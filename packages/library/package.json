@@ -1,0 +1,25 @@
+{
+    "name": "@universal-ui/library",
+    "version": "1.0.0",
+    "description": "Mitosis source code - The Factory",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "mitosis build",
+        "dev": "mitosis build --watch",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "mitosis",
+        "universal-ui",
+        "components"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@builder.io/mitosis": "^0.13.0",
+        "@builder.io/mitosis-cli": "^0.13.0",
+        "@types/node": "^25.2.0",
+        "typescript": "^5.9.3"
+    }
+}

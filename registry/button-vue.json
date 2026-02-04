@@ -1,0 +1,10 @@
+{
+  "name": "button",
+  "framework": "vue",
+  "files": [
+    {
+      "name": "Button.vue",
+      "content": "<template>\n  <button class=\"universal-btn button\"><slot /></button>\n</template>\n\n<script lang=\"ts\">\nimport { defineComponent } from \"vue\";\n\nexport default defineComponent({\n  name: \"button\",\n\n  props: [],\n});\n</script>\n\n<style scoped>\n.button {\n  padding: 10px 20px;\n  border-radius: var(--radius, 8px);\n  background-color: var(--primary, #000);\n  color: white;\n  border: none;\n  cursor: pointer;\n}\n</style>"
+    }
+  ]
+}

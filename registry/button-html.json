@@ -1,0 +1,10 @@
+{
+  "name": "button",
+  "framework": "html",
+  "files": [
+    {
+      "name": "Button.html",
+      "content": "<button class=\"universal-btn button\"><slot></slot></button>\n<style>\n  .button {\n    padding: 10px 20px;\n    border-radius: var(--radius, 8px);\n    background-color: var(--primary, #000);\n    color: white;\n    border: none;\n    cursor: pointer;\n  }\n</style>\n"
+    }
+  ]
+}

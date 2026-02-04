@@ -1,0 +1,23 @@
+{
+    "name": "@universal-ui/cli",
+    "version": "1.0.0",
+    "description": "CLI tool - The Truck (npx tool)",
+    "main": "index.js",
+    "bin": {
+        "universal-ui": "./index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "cli",
+        "universal-ui"
+    ],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "commander": "^14.0.3",
+        "node-fetch": "^2.7.0",
+        "prompts": "^2.4.2"
+    }
+}

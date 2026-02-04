@@ -1,0 +1,15 @@
+{
+  "name": "universal-ui",
+  "version": "1.0.0",
+  "description": "Universal UI - Write once, render everywhere",
+  "private": true,
+  "scripts": {
+    "build:library": "cd packages/library && pnpm run build",
+    "build:registry": "node scripts/build-registry.js",
+    "build": "pnpm run build:library && pnpm run build:registry",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
